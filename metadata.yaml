@@ -1,0 +1,6 @@
+name: astrbot_plugin_browserkit
+display_name: BrowserKit
+desc: "Give your bot a browser with page and image tools and optional read-only live viewing. / 为机器人提供网页操作、视觉工具与可选的只读直播。"
+version: v1.1.4
+author: Brandon & OpenAI
+astrbot_version: ">=4.26.5,<5"
